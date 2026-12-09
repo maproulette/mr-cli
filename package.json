@@ -24,7 +24,7 @@
   "dependencies": {
     "@xmldom/xmldom": "^0.9.12",
     "@turf/turf": "^5.1.6",
-    "glob": "^7.2.3",
+    "glob": "^14.0.6",
     "js-base64": "^2.5.2",
     "lodash.differenceby": "^4.8.0",
     "lodash.differencewith": "^4.5.0",
